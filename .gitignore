@@ -5,3 +5,5 @@ resources/
 .firebase/.*cache
 .hugo_build.lock
 public/
+.direnv/
+result*
