@@ -11,6 +11,7 @@ date: 2010-10-01
 * **Phone**: <a href="tel:+1-601-884-0354">601-884-0354</a>
 * **Web**: <a href="http://ericgar.com">http://ericgar.com</a>
 * **GitHub**: <a href="http://www.github.com/minusnine">minusnine</a>
+* **PGP**: <a href="/about/gpg.asc"><code>1EEA 8803 4B2F 3835 4745 9B6E A7CE 29E8 30C9 BBD2</code></a>
 
 ### ethos
 
