@@ -9,3 +9,6 @@ testdeploy:
 
 deploy:
 	hugo --gc --cleanDestinationDir && firebase deploy
+
+login:
+	firebase login --no-localhost   # Use eric@ericgar.com
